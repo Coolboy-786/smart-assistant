@@ -1,0 +1,6 @@
+# Requirements for AI Workflow Automation Agent
+
+langchain
+openai
+python-dotenv
+# Add other essential packages here
