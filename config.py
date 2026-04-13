@@ -1,0 +1,1 @@
+import os\n\nclass Config:\n    DEBUG = os.environ.get('DEBUG', False)\n    DATABASE_URL = os.environ.get('DATABASE_URL')\n    SECRET_KEY = os.environ.get('SECRET_KEY')\n    # Add other configuration settings as needed\n\n
